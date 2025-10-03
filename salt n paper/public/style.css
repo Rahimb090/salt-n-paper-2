@@ -1,0 +1,177 @@
+body {
+margin: 0px;
+}
+
+
+.header {
+    width: 100%;
+background-color:black ;
+
+padding: 10px 100px;
+
+
+}
+
+
+
+.logo>img {
+    width: 150px;
+}
+
+.menu >li {
+    display: inline-block;
+    color: white;
+    margin-right: 20px;
+}
+
+.logo,.right-side {
+display: inline-block;
+
+}
+
+.logo {
+    width: 30%;
+
+vertical-align: middle;
+
+
+}
+
+.right-side{
+    width: 50%;
+
+vertical-align: baseline;
+text-align: right;
+}
+
+.btns>button {
+    border: none;
+    padding: 15px 20px;
+    border-radius: 35px;
+    
+}
+.btn-one {
+    background-color: black;
+    color: white;
+    border: 1px solid white !important;
+
+}
+
+.btn-two{
+    background-color: red;
+    border: 1px solid red;
+    color: white;
+
+}
+
+.menu {
+    display: inline-block;
+}
+
+.btns {
+    display: inline-block;
+}
+.slide {
+    width: 100%;
+    height: 500px;
+}
+.slide>img{
+    width: 100%;
+    height: 100%;
+}
+
+.intro {
+    width: 100%;
+    height: 500px;
+    background-color: black;
+    */
+}
+.intro>.content> h2 {
+    color: white;
+}
+.intro>.content>p{
+    color: white;
+}
+.content{
+    text-align: center;
+    width: 100%;
+padding: 20px;
+}
+
+.card-logo{
+   text-align: center;
+    width: 250px;
+    background-color: white;
+    padding: 30px 10px;
+}
+
+.card-logo>img{
+    width: 70%;
+
+}
+
+.card-btn > button{
+    border: none;
+    padding: 15px 20px;
+    border-radius: 35px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.7) !important;
+}
+
+.card-btn{
+    width: 250px;
+    margin-top: 10px;
+    text-align: center;
+
+}
+.card{
+    display: inline-block;
+    
+}
+.card-container{
+    text-align: center;
+}
+.center-card{
+    margin: 0px 20px;
+}
+.page-1{
+    background-color: black;
+    color: white;
+    text-align: left;
+    padding-top: 20px;
+}
+.location-img{
+     text-align: center;
+    width: 250px;
+    background-color: white;
+    padding: 30px 10px;
+
+}
+.location >.location-logo{
+    text-align:center;
+    margin-top: -50px;
+background-color: black;
+padding: 30px;
+
+}
+.page-1>.c-btn{
+    border: none;
+    padding: 15px 20px;
+    border-radius: 50px;
+    background-color: black;
+    color:;
+    border: 1px solid rgba(255, 255, 255, 0.7) !important;
+    
+     
+}
+.color{
+    color: brown;
+}
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
